@@ -1,0 +1,7 @@
+C:\Users\hungw\source\repos\Demo1\Demo1\bin\Debug\Demo1.exe.config
+C:\Users\hungw\source\repos\Demo1\Demo1\bin\Debug\Demo1.exe
+C:\Users\hungw\source\repos\Demo1\Demo1\bin\Debug\Demo1.pdb
+C:\Users\hungw\source\repos\Demo1\Demo1\obj\Debug\Demo1.csproj.AssemblyReference.cache
+C:\Users\hungw\source\repos\Demo1\Demo1\obj\Debug\Demo1.csproj.CoreCompileInputs.cache
+C:\Users\hungw\source\repos\Demo1\Demo1\obj\Debug\Demo1.exe
+C:\Users\hungw\source\repos\Demo1\Demo1\obj\Debug\Demo1.pdb
